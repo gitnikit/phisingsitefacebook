@@ -1,0 +1,122 @@
+div{
+    border:2px;
+    width:550px; 
+    height:100vh;
+    align-items: center;
+    background-color:white;
+    margin:50px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.submit_btn{
+    background-color:rgb(13, 83, 233); border-radius: 30px;width: 550px;height: 45px; color: white; font-size: 15px; cursor: pointer;border-color: none; 
+}
+.account_btn{
+    width: 550px; border-radius: 30px; margin-top: 10px; height:45px; background-color: beige;font-size: 15px; cursor: pointer;border-color: none; 
+}
+
+.name{
+    border: 2px solid lightgray;
+    width:244px;
+    height:50px;
+    border-radius: 10px;
+    padding-left: 15px;
+    margin:4px;
+}
+.day{
+    border: 2px solid lightgray;
+    width:170px;
+    height:50px;
+    border-radius:10px;
+    cursor: pointer;
+    padding:12px;
+    margin:5px;
+
+}
+.month{
+    border: 2px solid lightgray;
+    width:170px;
+    height:50px;
+    border-radius:10px;
+     cursor: pointer;
+     padding:12px;
+    margin:5px;
+
+
+}
+.year{
+    border: 2px solid lightgray ;
+    width:170px;
+    height:50px;
+    border-radius:10px;
+     cursor: pointer;
+     padding:12px;
+    margin:5px;
+
+}
+.gender{
+    border: 2px solid lightgray;
+    width:540px;
+    height:50px;
+    border-radius:10px;
+     cursor: pointer;
+     padding:12px;
+    margin:5px;
+
+}
+.number{
+    border: 2px solid lightgray;
+    width:525px;
+    height:50px;
+    border-radius:10px;
+     padding-left:12px;
+    margin:5px;
+
+}
+.password{
+    border: 2px solid lightgray;
+    width:525px;
+    height:50px;
+    border-radius:10px;
+     padding-left:12px;
+    margin:5px;
+
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+.name:hover{
+    border-color:grey;
+}
+.day:hover{
+    border-color:grey;
+
+}
+.month:hover{
+    border-color:grey;
+
+}
+.year:hover{
+    border-color:grey;
+
+}
+.gender:hover{
+    border-color:grey;
+
+}
+.number:hover{
+    border-color:grey;
+
+}
+.password:hover{
+    border-color:grey;
+
+}
+.submit_btn:hover{
+    background-color: rgb(16, 76, 204);
+}
+.account_btn:hover{
+        background-color: rgb(250, 250, 190);
+}
